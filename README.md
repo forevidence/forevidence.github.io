@@ -98,6 +98,17 @@ The Weekly Briefing publishes to three channels off the single publish-PR merge:
 - **Email** — not yet wired; see the subscribe form notes above (an ESP like Buttondown
   can be driven from the same merge event, or consume the feed directly).
 
+## Repo skills
+`.claude/skills/` holds skills for Claude Code sessions in this repo.
+
+| Skill | What it does |
+|-------|--------------|
+| `eli5` | Explains a concept, policy term, page of copy, or repo mechanic in plain language — one-line answer, a concrete analogy, how it works, why it matters, then a jargon glossary. Triggers on "eli5", "in plain English", "explain this simply", or any request for a non-expert version. Ask for it by name with `/eli5`. |
+
+To add another, create `.claude/skills/<name>/SKILL.md` with YAML frontmatter
+(`name` + a `description` that says *when* to use it, since that description is
+what makes Claude reach for the skill) followed by the instructions in Markdown.
+
 ## Notes
 - All content is **draft copy for review** — footers are marked accordingly.
 - The site intentionally does not name any specific credentialing partner.
