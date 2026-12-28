@@ -191,7 +191,7 @@
         },
         {
           "headline": "EU AI Act: two Commission consultations close in early January",
-          "summary": "The EU was quiet this week. Two AI Act consultations remain open: draft guidelines on the new prohibition of AI systems generating non-consensual intimate imagery and child sexual abuse material, closing 8 January 2027, and a draft template for the fundamental rights impact assessment that certain deployers of high-risk systems must complete, closing 15 January 2027. In its 17 December brief, CDT Europe called the draft template brief and high-level.",
+          "summary": "The EU was quiet this week. Two AI Act consultations remain open: draft guidelines on the new prohibition of AI systems generating non-consensual intimate imagery and child sexual abuse material, closing 8 January 2027, and a draft template for the fundamental rights impact assessment that certain deployers of high-risk systems must complete, closing 15 January 2027.",
           "why_it_matters": "The impact assessment template will fix what a deployer must write down before using a high-risk system and submit to a market surveillance authority. How specific it is determines whether the completed document is checkable or a formality.",
           "sources": [
             {
@@ -201,10 +201,6 @@
             {
               "title": "European Commission (prohibited practices guidelines consultation)",
               "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
-            },
-            {
-              "title": "Center for Democracy and Technology Europe (secondary)",
-              "url": "https://cdt.org/insights/eu-tech-policy-brief-december-2026/"
             }
           ]
         }
@@ -220,16 +216,16 @@
           "why_it_matters": "The verification duties mostly start later than the laws do. Illinois's annual third-party audits begin in 2028. In California, criteria for verification organisations are due by 1 May 2027 and the auditor registry by 1 December 2027, and auditors must be registered from 2029. Who qualifies, what independence means and what records must be kept will be settled in between.",
           "sources": [
             {
-              "title": "Illinois Public Act 104-0538",
-              "url": "https://ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538"
+              "title": "DLA Piper (Illinois Artificial Intelligence Safety Measures Act)",
+              "url": "https://www.dlapiper.com/en/insights/publications/2026/07/the-artificial-intelligence-safety-measures-act-illinois"
             },
             {
               "title": "Colorado Attorney General (letter, 11 December 2026)",
               "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf"
             },
             {
-              "title": "Akin (SB 813 and AB 1405)",
-              "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/california-enacts-ai-auditor-registry-and-independent-verification-framework-sb-813-and-ab-1405"
+              "title": "Crowell & Moring (California SB 813 and AB 1405)",
+              "url": "https://www.crowell.com/en/insights/client-alerts/california-establishes-first-in-the-nation-framework-for-verifying-independent-ai-auditors"
             },
             {
               "title": "Government Technology (California deadlines)",
