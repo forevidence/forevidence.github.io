@@ -5,8 +5,17 @@
   <link rel="self" type="application/atom+xml" href="https://forevidence.ai/weekly-briefing/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://forevidence.ai/weekly-briefing.html"/>
   <id>https://forevidence.ai/weekly-briefing/feed.xml</id>
-  <updated>2026-08-04T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author><name>ForEvidence.ai</name></author>
+  <entry>
+    <title>ForEvidence Weekly Briefing — week of 11 December 2026</title>
+    <link rel="alternate" type="text/html" href="https://forevidence.ai/weekly-briefing.html?date=2026-12-11"/>
+    <id>https://forevidence.ai/weekly-briefing.html?date=2026-12-11</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>Independent verification moved from principle to draft text this week: the UK AI Security Institute, NIST, California and Congress each published documents that say who checks an AI developer's claims and what record must exist. Most of it is still draft, voluntary or newly introduced.</summary>
+    <content type="html">&lt;p&gt;&lt;em&gt;Independent verification moved from principle to draft text this week: the UK AI Security Institute, NIST, California and Congress each published documents that say who checks an AI developer's claims and what record must exist. Most of it is still draft, voluntary or newly introduced.&lt;/em&gt;&lt;/p&gt;&lt;h3&gt;Top developments&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;UK AI Security Institute publishes three draft technical best practices for frontier AI&lt;/li&gt;&lt;li&gt;CLAIM Act introduced in Congress: developer liability for harm caused by AI agents&lt;/li&gt;&lt;li&gt;California: bill would embed state-assigned evaluators in frontier labs; Governor orders agencies to prepare&lt;/li&gt;&lt;li&gt;Anthropic raises two self-assessed catastrophic-risk ratings and says confidence is harder to reach&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Eval, guardrails and observability&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;AISI: an open-weight model now matches a June 2026 frontier model on new cyber ranges&lt;/li&gt;&lt;li&gt;LangChain launches LangSmith Managed Agents for long-running agents&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;AI standards&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;NIST releases draft successor to the AI Risk Management Framework for comment&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;AI regulation and policy&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Microsoft asks Congress for binding frontier-model rules, including government evaluations&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Watch next week&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;15 December: NIST walks through the SI RMF 2.0 draft as the G20 meets in Miami&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://forevidence.ai/weekly-briefing.html?date=2026-12-11"&gt;Read the full briefing, with sources for every item →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>ForEvidence Weekly Briefing — week of 31 July 2026</title>
     <link rel="alternate" type="text/html" href="https://forevidence.ai/weekly-briefing.html?date=2026-07-31"/>
