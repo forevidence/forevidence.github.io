@@ -4,6 +4,12 @@
   "publish_day": "friday",
   "editions": [
     {
+      "date": "2026-12-25",
+      "item_count": 10,
+      "has_analysis": true,
+      "corrected": false
+    },
+    {
       "date": "2026-12-18",
       "item_count": 13,
       "has_analysis": true,
