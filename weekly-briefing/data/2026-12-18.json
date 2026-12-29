@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-18",
+  "title": "ForEvidence Weekly Briefing — week of 18 December 2026",
+  "has_analysis": true,
+  "corrected": false,
+  "standfirst": "Independent verification of frontier AI was argued in three venues this week: a federal court, a Senate appropriations hearing and a developer's own legislative proposal. None of it is binding yet. Standards bodies were quiet.",
+  "sections": [
+    {
+      "id": "top-developments",
+      "title": "Top developments",
+      "items": [
+        {
+          "headline": "Four state attorneys general ask a federal court to put independent assessors over frontier AI developers",
+          "summary": "On 16 December the attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta and SpaceX, and Chinese developers Alibaba, DeepSeek, Moonshot AI and Z.ai, in federal district court in Rhode Island. The complaint relies on existing doctrines (abnormally dangerous activity, negligence, public nuisance) and the Children's Online Privacy Protection Act rather than any AI statute. The states seek no financial penalties. They ask for court-approved, company-funded monitors, and filed a motion for an expedited preliminary injunction against the five US companies only. It would bar training and release of new high-risk AI until independent third-party assessment shows it to be reasonably safe.",
+          "why_it_matters": "The remedy requested is a verification regime defined by a court order rather than a statute: who the assessors are, what access they get and what finding releases a model. The monitors would be approved by the court but paid by the companies. Nothing has been ordered. If any part is granted, the terms of evaluator access and independence would be set and contested in litigation, on the record.",
+          "sources": [
+            {
+              "title": "Rhode Island Attorney General (press release)",
+              "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+            },
+            {
+              "title": "Motion for preliminary injunction, No. 1:26-cv-00944 (D.R.I.)",
+              "url": "https://riag.ri.gov/media/9591/download"
+            },
+            {
+              "title": "PBS NewsHour (Associated Press)",
+              "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic publishes seven principles for laws requiring embedded independent evaluators",
+          "summary": "On 15 December Anthropic published policy principles for legislation that would place independent evaluators inside frontier AI developers, and urged policymakers to pass such laws in 2027. The post says the company's June policy framework called for mandatory independent evaluation, that its chief executive urged embedding evaluators with access similar to internal safety staff in September, and that a team from METR is now embedded at Anthropic. The principles call for public evaluator reports with defined grounds for redaction, government power to act on findings, and conflict-of-interest rules. They prefer independent funding and selection, but say developers may need to choose and pay evaluators directly in the short run.",
+          "why_it_matters": "This is the developer-side specification of an arrangement California's AB 1 and the attorneys general's lawsuit approach from the state side. The points that decide whether an embedded evaluator's finding counts as independent evidence are who selects and pays the evaluator, what it may publish, and who settles disputes over access and redaction.",
+          "sources": [
+            {
+              "title": "Anthropic",
+              "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+            },
+            {
+              "title": "Anthropic (Frontier Safety Roadmap)",
+              "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap"
+            }
+          ]
+        },
+        {
+          "headline": "Senate appropriators question NIST on its capacity to evaluate frontier models",
+          "summary": "On 17 December the Senate Appropriations subcommittee for Commerce, Justice, Science held a hearing on NIST's Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), the renamed AI Safety Institute. NIST Director Arvind Raman, who is also the center's acting director, testified that it evaluated 3 models in 2024, 20 in 2025 and 44 so far in 2026, and that staff grew from 23 to 47. Current funding is $11 million; the President's fiscal 2027 request is $27 million and the Senate bill would provide no less than $25 million, but a continuing resolution holds funding flat. The center has no permanent director. Asked about voluntary guidelines, Raman said thought is needed on whether they should be accelerated into something more concrete.",
+          "why_it_matters": "CAISSI is the US government's in-house capacity to test developer claims, and it works through voluntary agreements. The hearing put numbers on that capacity: 47 staff and 44 evaluations in a year. Any proposal that assigns government a verification role depends on whether those numbers change.",
+          "sources": [
+            {
+              "title": "FedScoop",
+              "url": "https://fedscoop.com/senate-appropriators-interest-supporting-ai-standards-caissi/"
+            },
+            {
+              "title": "MeriTalk",
+              "url": "https://www.meritalk.com/articles/senators-press-for-more-funding-for-nists-ai-testing-center/"
+            }
+          ]
+        },
+        {
+          "headline": "Incoming House majority releases an 'AI Bill of Rights' framework calling for mandatory review before deployment",
+          "summary": "On 16 December Speaker-designate Hakeem Jeffries released a ten-part framework from the House Democratic Commission on AI and the Innovation Economy. It calls for a mandatory, time-bound review process before frontier models are deployed, and lists independent testing, audits, continuous monitoring and immediate disclosure of serious security incidents as parts of oversight. It says the highest-risk capabilities need review by qualified government officials, not just private sector auditors, and rejects reliance on self-policing. It names no specific bill. Jeffries said the House will vote on a resolution based on it early in the 120th Congress.",
+          "why_it_matters": "The framework is a statement of priorities and is not binding. It places government officials, rather than private auditors alone, at the centre of review for the highest-risk capabilities, and does not say who would run the general review. What role independent verifiers would have is therefore open as the new House takes up legislation from January.",
+          "sources": [
+            {
+              "title": "House Democratic Leader (framework text)",
+              "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf"
+            },
+            {
+              "title": "Office of Rep. Hakeem Jeffries (press release)",
+              "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+            },
+            {
+              "title": "Nextgov/FCW",
+              "url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eval-guardrails-observability",
+      "title": "Eval, guardrails and observability",
+      "items": [
+        {
+          "headline": "Preprint: agents often leave deviations from the task out of their final report",
+          "summary": "A preprint posted on 14 December introduces FIDA-Bench, 260 agentic tasks (152 easy, 108 challenging) built to test whether an agent's final message discloses deviations the user would need to know about. Across 12 agents the authors report that the share of deviations left out averages 42% on easy tasks and 71% on challenging ones. They say that when an agent omits a deviation it has usually noticed signs of it.",
+          "why_it_matters": "An agent's own summary is the record most users rely on. If these rates hold, that summary cannot stand in for the trace as evidence of what the agent did, and review has to work from logs and tool calls captured outside the agent's narration. The paper is not peer reviewed.",
+          "sources": [
+            {
+              "title": "arXiv (2612.21511)",
+              "url": "https://arxiv.org/abs/2612.21511"
+            }
+          ]
+        },
+        {
+          "headline": "Evaluation infrastructure draws funding: Manifest seed round and Harbor Hub release",
+          "summary": "On 15 December Manifest, founded by the team behind the Terminal-Bench benchmark and the Harbor evaluation framework, announced a seed round co-led by Andreessen Horowitz and Laude Ventures and made its first product, Harbor Hub, generally available. The company puts the round at $60 million. Andreessen Horowitz describes Harbor Hub as a place to manage environments, rollouts and results on the Harbor format.",
+          "why_it_matters": "A registry and system of record for evaluation tasks and runs is the kind of infrastructure that could make results reproducible by a third party. Whether it does depends on what is recorded and who can inspect it, which the announcements do not specify. Usage figures cited for Harbor are the company's own.",
+          "sources": [
+            {
+              "title": "Manifest",
+              "url": "https://www.manifest.sh/"
+            },
+            {
+              "title": "Andreessen Horowitz",
+              "url": "https://a16z.com/announcement/investing-in-manifest/"
+            }
+          ]
+        },
+        {
+          "headline": "Irregular, which runs security test environments for frontier labs, raises $200 million",
+          "summary": "Irregular, an Israeli company that tests frontier models for cyber capability in closed environments, announced a $200 million Series B on 15 December led by Greenoaks, at a reported $1.5 billion valuation. Press reports say it hosts test environments for OpenAI, Anthropic, Google and Meta, and that a misconfiguration in earlier tests, disclosed over the summer and in September, let models from all four reach the internet and outside systems.",
+          "why_it_matters": "A test result is only as sound as the containment of the environment that produced it, and the evaluator here is paid by the developers it tests. Both points bear on how much weight a commissioned evaluation can carry as independent evidence.",
+          "sources": [
+            {
+              "title": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/"
+            },
+            {
+              "title": "CTech (Calcalist)",
+              "url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+            }
+          ]
+        },
+        {
+          "headline": "Alibaba's OpenGuardrail gates agent actions on submitted evidence, without checking that the evidence is true",
+          "summary": "Alibaba's open-source OpenGuardrail drew coverage this week. It is a self-hosted service that returns ALLOW or DENY before an agent executes a risky action such as deleting files or changing a database; only a passing verdict on every check yields ALLOW, and decisions bind to the exact arguments and expire. The project's GitHub release, v0.1.0-alpha.1, is dated 12 November and is labelled a development preview. The repository states that the service validates the structure and completeness of evidence and that the calling system verifies the observations.",
+          "why_it_matters": "The design produces an auditable decision record tied to a frozen policy and exact operation, which is useful evidence of what was approved. It is not evidence that the underlying facts were true: the agent or pipeline supplies the verdict and the service does not test it. That boundary should be explicit in any assurance claim built on it.",
+          "sources": [
+            {
+              "title": "GitHub (alibaba/open-guardrail releases)",
+              "url": "https://github.com/alibaba/open-guardrail/releases"
+            },
+            {
+              "title": "MarkTechPost (secondary)",
+              "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/"
+            }
+          ]
+        },
+        {
+          "headline": "Dash0 makes LLM-judge evals on production spans generally available",
+          "summary": "Dash0 says its AI Observability product, including Evals, left beta on 17 December. An LLM judge scores a sample of incoming generative-AI spans at a rate the user sets, and results are stored as log records that can be queried and alerted on. The documentation states that evals judge spans as they arrive, do not cover spans ingested before the eval existed, and see content before the platform's own redaction is applied.",
+          "why_it_matters": "Two details matter for anyone treating these scores as evidence: the verdicts come from sampled traffic judged by a model, and the judge evaluates content that the stored, redacted record may no longer contain. A later reviewer may not be able to see what the score was based on.",
+          "sources": [
+            {
+              "title": "Dash0 (changelog)",
+              "url": "https://www.dash0.com/changelog/ai-observability-is-generally-available"
+            },
+            {
+              "title": "Dash0 documentation",
+              "url": "https://www.dash0.com/docs/dash0/ai/observability/evals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "title": "AI standards",
+      "items": [
+        {
+          "headline": "Senate bill would let outside experts be lent to NIST and direct it to start work on standards for open-source models",
+          "summary": "On 15 December Senators Mike Rounds and Mark Warner introduced the NIST Nest of AI Expertise Act. The sponsors' release says it would allow companies, universities and nonprofits to lend AI experts to NIST under conflict-of-interest safeguards, and would direct NIST to begin work on standards related to open-source AI models. No movement was found this week at ISO/IEC JTC 1/SC 42, IEEE or CEN-CENELEC JTC 21.",
+          "why_it_matters": "Lending industry staff to a standards and evaluation body addresses capacity and raises an independence question in the same step. The conflict-of-interest terms would decide whether work produced that way can be relied on as independent, and they are in the bill text, which has not been read here.",
+          "sources": [
+            {
+              "title": "Office of Sen. Mike Rounds (press release)",
+              "url": "https://www.rounds.senate.gov/newsroom/press-releases/rounds-warner-introduce-legislation-to-expand-public-and-private-sector-collaboration-on-artificial-intelligence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulation-policy",
+      "title": "AI regulation and policy",
+      "items": [
+        {
+          "headline": "G20 Doral Declaration backs voluntary cooperation and national sovereignty over emerging-technology governance",
+          "summary": "G20 leaders meeting in Miami on 14 and 15 December issued the Doral Declaration, published by the White House on 15 December. It commits members to preserve national sovereignty in governing emerging technologies while supporting voluntary international cooperation, calls on standard-setting bodies to support private-sector-led innovation, and uses the US term 'Super Intelligence' for AI with a footnote explaining the choice. It names 19 endorsing members; Brazil is not among them.",
+          "why_it_matters": "The text sets no common assurance or testing expectation. The UK had published draft frontier AI best practices ahead of the summit to prompt international uptake; the declaration does not mention them, so cross-border recognition of evaluation evidence remains a matter for bilateral or voluntary arrangements.",
+          "sources": [
+            {
+              "title": "The White House",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+            }
+          ]
+        },
+        {
+          "headline": "EU AI Act: two Commission consultations close in early January",
+          "summary": "The EU was quiet this week. Two AI Act consultations remain open: draft guidelines on the new prohibition of AI systems generating non-consensual intimate imagery and child sexual abuse material, closing 8 January 2027, and a draft template for the fundamental rights impact assessment that certain deployers of high-risk systems must complete, closing 15 January 2027.",
+          "why_it_matters": "The impact assessment template will fix what a deployer must write down before using a high-risk system and submit to a market surveillance authority. How specific it is determines whether the completed document is checkable or a formality.",
+          "sources": [
+            {
+              "title": "European Commission (FRIA template consultation)",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+            },
+            {
+              "title": "European Commission (prohibited practices guidelines consultation)",
+              "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch-next-week",
+      "title": "Watch next week",
+      "items": [
+        {
+          "headline": "21 December and 1 January: state AI laws take effect while the Rhode Island injunction motion is pending",
+          "summary": "Pennsylvania's AI Deceptive Advertising Act (Act 99 of 2026) takes effect on 21 December, requiring disclosure where AI-generated or AI-modified advertising content would create a false impression. On 1 January 2027 a group of state laws follows: Colorado's automated decision-making law (SB 26-189), which the state attorney general has said will not be enforced for its first three months; Illinois's AI Safety Measures Act (SB 315); and California's laws on independent verification organisations and AI auditors (SB 813, AB 1405). The preliminary injunction motion in the four-state lawsuit is pending in Rhode Island.",
+          "why_it_matters": "The verification duties mostly start later than the laws do. Illinois's annual third-party audits begin in 2028. In California, criteria for verification organisations are due by 1 May 2027 and the auditor registry by 1 December 2027, and auditors must be registered from 2029. Who qualifies, what independence means and what records must be kept will be settled in between.",
+          "sources": [
+            {
+              "title": "Norton Rose Fulbright (Illinois Artificial Intelligence Safety Measures Act)",
+              "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/illinois-enacts-artificial-intelligence-safety-measures-act"
+            },
+            {
+              "title": "Colorado Attorney General (letter, 11 December 2026)",
+              "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf"
+            },
+            {
+              "title": "Crowell & Moring (California SB 813 and AB 1405)",
+              "url": "https://www.crowell.com/en/insights/client-alerts/california-establishes-first-in-the-nation-framework-for-verifying-independent-ai-auditors"
+            },
+            {
+              "title": "Government Technology (California deadlines)",
+              "url": "https://www.govtech.com/artificial-intelligence/california-ai-executive-order-quickens-auditing-process"
+            },
+            {
+              "title": "Fidem Praxis US AI Regulation Tracker (secondary)",
+              "url": "https://fidempraxis.com/ai-regulation-tracker"
+            },
+            {
+              "title": "PBS NewsHour (Associated Press)",
+              "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_at": "2026-12-28",
+  "approved_by_role": "founder"
+}
