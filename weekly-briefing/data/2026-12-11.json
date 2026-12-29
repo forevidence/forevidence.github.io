@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-11",
+  "title": "ForEvidence Weekly Briefing — week of 11 December 2026",
+  "has_analysis": true,
+  "corrected": false,
+  "standfirst": "Independent verification moved from principle to draft text this week: the UK AI Security Institute, NIST, California and Congress each published documents that say who checks an AI developer's claims and what record must exist. Most of it is still draft, voluntary or newly introduced.",
+  "sections": [
+    {
+      "id": "top-developments",
+      "title": "Top developments",
+      "items": [
+        {
+          "headline": "UK AI Security Institute publishes three draft technical best practices for frontier AI",
+          "summary": "On 10 December the AI Security Institute (AISI) published first versions of three voluntary technical best practices: monitoring of high-risk internal deployments, transparency on AI R&D automation, and risk documentation for high-stakes activities such as large training runs. Each asks developers to state claims precisely enough to be tested, back them with evidence that independent experts and governments can check, and share them as openly as security allows. AISI says the documents are for discussion and that following them would not certify a developer as safe.",
+          "why_it_matters": "The drafts treat a safety claim as something a third party must be able to falsify, and they put the decision record (risks, safeguards, independent review, a named accountable person) before the activity starts rather than after. That is an assurance structure, written by a government evaluator, that verification bodies can test their own methods against.",
+          "sources": [
+            {
+              "title": "AI Security Institute",
+              "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+            },
+            {
+              "title": "GOV.UK",
+              "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+            }
+          ]
+        },
+        {
+          "headline": "CLAIM Act introduced in Congress: developer liability for harm caused by AI agents",
+          "summary": "On 9 December Representatives Lori Trahan and Becca Balint and Senators Richard Blumenthal and Adam Schiff introduced the Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act. Under the sponsors' summary, a developer is liable when its AI system injures a third party through conduct that would be negligence, an intentional tort or a crime if a person did it, unless the user or a company that modified the system intended the conduct or was negligent. The bill creates a federal cause of action and does not preempt state law. Its text presumes the required mental state where a person acting the same way would have had it, and lets the developer rebut that with evidence of the system's reasoning or decision process. The sponsors' release gives reasoning traces, tool calls and logs as examples.",
+          "why_it_matters": "The sponsors name reasoning traces, tool calls and logs as evidence a developer could rely on; the bill text itself speaks only of evidence of the system's reasoning or decision process. If enacted, the integrity and completeness of agent records would bear on liability, which raises the stakes for how those records are captured, retained and independently verified.",
+          "sources": [
+            {
+              "title": "Office of Rep. Lori Trahan (press release)",
+              "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878"
+            },
+            {
+              "title": "Office of Rep. Lori Trahan (bill text)",
+              "url": "https://trahan.house.gov/uploadedfiles/claim_act_final.pdf"
+            }
+          ]
+        },
+        {
+          "headline": "California: bill would embed state-assigned evaluators in frontier labs; Governor orders agencies to prepare",
+          "summary": "On 7 December Assemblymember Rebecca Bauer-Kahan introduced AB 1, the ASSURE Act, with coauthors Speaker Robert Rivas and Senator Steve Padilla. Her office says it mandates independent oversight of large frontier developers through state-assigned embedded evaluators, shortens critical-incident reporting from 15 days to 24 hours (one hour where lives are at imminent risk), and lets the Office of Emergency Services suspend a model's training, use or release. On 11 December Governor Newsom issued an executive order directing agencies to prepare for such laws, including drafting metrics on recursive self-improvement that later legislation could require developers to disclose, and guidance for risk-containment protocols with an emergency shut-off procedure.",
+          "why_it_matters": "AB 1 would move third-party evaluation from a commissioned engagement to a standing, state-assigned presence inside the developer, with reporting clocks measured in hours. Together with California's newly enacted framework for independent verification organisations and its auditor registry, it starts to specify who may act as a verifier and on what terms.",
+          "sources": [
+            {
+              "title": "Office of Assemblymember Bauer-Kahan",
+              "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+            },
+            {
+              "title": "Office of the Governor of California",
+              "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+            },
+            {
+              "title": "Executive Order N-16-26 (signed text)",
+              "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic raises two self-assessed catastrophic-risk ratings and says confidence is harder to reach",
+          "summary": "On 10 December Anthropic published two updates to its August 2026 Risk Report. It now rates catastrophic risk from misalignment as low but increased since August, and moved risk from automated AI R&D from low to uncertain. The company says the change follows from a more capable internal model rather than any incident, that its assessment partly relies on subjective judgment, and that it has delayed pretraining of its next frontier model until January.",
+          "why_it_matters": "A developer is stating in public that its own evidence leaves room for a wide range of views about risk. That is a self-reported limit on self-assessment, and it bears on how much weight a first-party risk report can carry without independent review of the underlying evidence.",
+          "sources": [
+            {
+              "title": "Anthropic",
+              "url": "https://www.anthropic.com/news/risk-report-updates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eval-guardrails-observability",
+      "title": "Eval, guardrails and observability",
+      "items": [
+        {
+          "headline": "AISI: an open-weight model now matches a June 2026 frontier model on new cyber ranges",
+          "summary": "AISI reported on 8 December that Moonshot AI's Kimi K3.1 Pro performs comparably to Anthropic's Claude Mythos 5 on three new, harder cyber ranges. Kimi completed the 'Doing Life' range in 3 of 10 attempts against 2 of 10 for Mythos 5; neither completed the hardest range, Zero Energy, in 12 attempts each. AISI notes the model refused none of the tasks and that, with 10 to 12 attempts per range, modest differences between the two cannot be ruled out.",
+          "why_it_matters": "The post is a worked example of reporting an agent evaluation with its limits attached: attempt counts, token budgets, scaffold, what the ranges lack (no defenders, a planted attack path on two of three), and what 'comparable' means statistically. Those disclosures are what let a reader judge how far the result generalises.",
+          "sources": [
+            {
+              "title": "AI Security Institute",
+              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+            }
+          ]
+        },
+        {
+          "headline": "LangChain launches LangSmith Managed Agents for long-running agents",
+          "summary": "LangChain announced LangSmith Managed Agents on 9 December. The company says it bundles its Deep Agents harness with LangSmith Agent Server, with memory, schedules and authentication built in, and that runs can be traced and improved with LangSmith dashboards and evaluators. LangChain's documentation labels the product beta.",
+          "why_it_matters": "Agents that run on schedules and persist memory across sessions produce a longer and less bounded record than a single task run. Whether the trace of such an agent is complete and attributable to a given actor is a vendor claim at this stage, not an independently tested property.",
+          "sources": [
+            {
+              "title": "LangChain",
+              "url": "https://www.langchain.com/blog/langsmith-managed-agents"
+            },
+            {
+              "title": "LangChain documentation",
+              "url": "https://docs.langchain.com/langsmith/javascript/managed-agents-patterns.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "title": "AI standards",
+      "items": [
+        {
+          "headline": "NIST releases draft successor to the AI Risk Management Framework for comment",
+          "summary": "On 9 December NIST released an initial public draft of the Super Intelligence Risk Management Framework 2.0 (SI RMF 2.0), the successor to AI RMF 1.0; the new name follows a September executive order on federal terminology. NIST says the structure is unchanged, with four core functions and 72 subcategories, and that the draft is backward-compatible while adding a focus on agentic and generative systems. Comments are due 8 February 2027. On agentic systems, section 3.3 says they may be designed with clear scope constraints, traceable logging and comprehensive permission controls.",
+          "why_it_matters": "The RMF is the reference many organisations map their AI governance evidence to. A backward-compatible revision keeps existing mappings usable; the agentic language is permissive, so the open question for assurance practice is what evidence would show that logs and controls of this kind are in place and working.",
+          "sources": [
+            {
+              "title": "NIST (news release)",
+              "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+            },
+            {
+              "title": "NIST (draft text)",
+              "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulation-policy",
+      "title": "AI regulation and policy",
+      "items": [
+        {
+          "headline": "Microsoft asks Congress for binding frontier-model rules, including government evaluations",
+          "summary": "In a post and white paper published 8 December, Microsoft President Brad Smith asked Congress to pass AI safety legislation in the first half of 2027 and set out five steps. They include government evaluations of frontier models with legal authority to halt or delay a release, know-your-customer duties for cloud providers, and incident reporting. The post says government testing should complement internal controls that include third-party evaluations and board oversight, and that controls outside the model should preserve independently verifiable evidence.",
+          "why_it_matters": "A large deployer is arguing that self-regulation and voluntary testing are not sufficient and that evidence about agent behaviour should be held outside the model and be checkable by others. This is a position paper, not a bill; it shows where one major vendor would accept external evaluation.",
+          "sources": [
+            {
+              "title": "Microsoft (Official Microsoft Blog)",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch-next-week",
+      "title": "Watch next week",
+      "items": [
+        {
+          "headline": "15 December: NIST walks through the SI RMF 2.0 draft as the G20 meets in Miami",
+          "summary": "NIST will hold a public webinar on the SI RMF 2.0 draft on Tuesday 15 December at 11:30 a.m. EST. The UK government says it published the AISI best practices to prompt international discussion ahead of the G20 in Miami. Anthropic's published roadmap also lists a policy proposal on embedded third-party evaluators as due 15 December.",
+          "why_it_matters": "Each event tests whether independent verification gets specified or stays a principle: what NIST says the agentic material requires, whether any government takes up AISI's drafts, and how a developer proposes that embedded evaluators should work.",
+          "sources": [
+            {
+              "title": "NIST",
+              "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+            },
+            {
+              "title": "GOV.UK",
+              "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+            },
+            {
+              "title": "Anthropic (RSP roadmap)",
+              "url": "https://anthropic.com/rsp/roadmap"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_at": "2026-12-28",
+  "approved_by_role": "founder"
+}
