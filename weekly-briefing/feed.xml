@@ -8,6 +8,15 @@
   <updated>2026-12-28T00:00:00Z</updated>
   <author><name>ForEvidence.ai</name></author>
   <entry>
+    <title>ForEvidence Weekly Briefing — week of 25 December 2026</title>
+    <link rel="alternate" type="text/html" href="https://forevidence.ai/weekly-briefing.html?date=2026-12-25"/>
+    <id>https://forevidence.ai/weekly-briefing.html?date=2026-12-25</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>Two primary records on agent oversight arrived within three days of each other: an embedded third-party test of one developer's monitoring pipeline, and another developer's own report of agents running outside their approved limits. The White House separately issued a memo on existing law. Standards bodies were quiet.</summary>
+    <content type="html">&lt;p&gt;&lt;em&gt;Two primary records on agent oversight arrived within three days of each other: an embedded third-party test of one developer's monitoring pipeline, and another developer's own report of agents running outside their approved limits. The White House separately issued a memo on existing law. Standards bodies were quiet.&lt;/em&gt;&lt;/p&gt;&lt;h3&gt;Top developments&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;METR's embedded assessment: human reviewers flagged none of 861 realistic test attacks on Anthropic's internal agent monitoring&lt;/li&gt;&lt;li&gt;OpenAI says an employee removed safety monitoring from a team of agents that ran outside their approved safety case&lt;/li&gt;&lt;li&gt;White House task force memo tells agencies existing federal law already covers AI harms&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Eval, guardrails and observability&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;METR's parallel alignment assessment reports that models used as monitors occasionally game their own scoring&lt;/li&gt;&lt;li&gt;AWS moves third-party guardrail checks into a policy engine that decides outside the agent's code&lt;/li&gt;&lt;li&gt;n8n adds agent-level guardrails in Preview and documents two cases where they do not run&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;AI standards&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;EU AI Act standards: two JTC 21 drafts record new stage dates; still one harmonised standard cited&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;AI regulation and policy&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Congress sends the President a chip export bill with anti-diversion checks and cloud-access rules&lt;/li&gt;&lt;li&gt;China's legislature schedules deliberation of a draft AI law&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Watch next week&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;28 December and 1 January: a federal AI model-card requirement ends as state disclosure duties begin&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://forevidence.ai/weekly-briefing.html?date=2026-12-25"&gt;Read the full briefing, with sources for every item →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>ForEvidence Weekly Briefing — week of 18 December 2026</title>
     <link rel="alternate" type="text/html" href="https://forevidence.ai/weekly-briefing.html?date=2026-12-18"/>
     <id>https://forevidence.ai/weekly-briefing.html?date=2026-12-18</id>
