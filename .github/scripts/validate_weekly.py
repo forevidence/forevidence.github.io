@@ -16,7 +16,9 @@ Checks:
      its corrections[] / corrected fields — items are immutable after publish.
   6. Strings contain no HTML-tag-like sequences or control characters
      (defense-in-depth with the text-node renderer).
-  7. --check-urls: source URLs of new/changed editions must resolve.
+  7. --check-urls: source URLs of new editions must not be missing (404, 410
+     or an unknown host). A site that refuses the checker, errors or times out
+     is reported as a warning to check by hand: many publishers block bots.
 
 Usage: validate_weekly.py --base-ref <sha> [--check-urls]
 Exit: 0 ok, 1 validation failure.
@@ -25,8 +27,10 @@ Exit: 0 ok, 1 validation failure.
 import argparse
 import json
 import re
+import socket
 import subprocess
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -46,11 +50,18 @@ PROVENANCE_EXEMPT = {"2026-07-31"}
 TAG_RE = re.compile(r"<\s*[a-zA-Z/!]")
 CTRL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
 
+MISSING_STATUS = {404, 410}
+
 errors = []
+warnings = []
 
 
 def err(msg):
     errors.append(msg)
+
+
+def warn(msg):
+    warnings.append(msg)
 
 
 def at_base(ref, path):
@@ -77,18 +88,26 @@ def check_strings(obj, where):
 
 
 def check_url(url):
-    req = urllib.request.Request(url, method="HEAD",
-                                 headers={"User-Agent": "forevidence-validator"})
-    try:
-        urllib.request.urlopen(req, timeout=15)
-        return True
-    except Exception:
+    """Return (verdict, detail). Verdict is "ok", "missing" when the page or
+    host does not exist, or "unverified" when the site would not say."""
+    detail = ""
+    for method in ("HEAD", "GET"):
+        req = urllib.request.Request(url, method=method,
+                                     headers={"User-Agent": "forevidence-validator"})
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "forevidence-validator"})
-            urllib.request.urlopen(req, timeout=15)
-            return True
-        except Exception:
-            return False
+            with urllib.request.urlopen(req, timeout=15):
+                return "ok", ""
+        except urllib.error.HTTPError as e:
+            verdict = "missing" if e.code in MISSING_STATUS else "unverified"
+            detail = f"HTTP {e.code}"
+        except Exception as e:
+            reason = getattr(e, "reason", e)
+            # EAI_AGAIN is a temporary DNS failure, not an unknown host
+            unknown_host = (isinstance(reason, socket.gaierror)
+                            and reason.errno != socket.EAI_AGAIN)
+            verdict = "missing" if unknown_host else "unverified"
+            detail = str(reason) or type(e).__name__
+    return verdict, detail
 
 
 def validate_edition(path, doc, is_new, check_urls):
@@ -132,8 +151,13 @@ def validate_edition(path, doc, is_new, check_urls):
                 url = str(src.get("url", ""))
                 if not url.startswith("https://"):
                     err(f"{where}: source URL not https: {url!r}")
-                elif check_urls and is_new and not check_url(url):
-                    err(f"{where}: source URL does not resolve: {url}")
+                elif check_urls and is_new:
+                    verdict, detail = check_url(url)
+                    if verdict == "missing":
+                        err(f"{where}: source URL does not resolve: {url} ({detail})")
+                    elif verdict == "unverified":
+                        warn(f"{where}: could not confirm source URL, "
+                             f"check it by hand: {url} ({detail})")
 
     check_strings(doc, name)
     return count
@@ -201,6 +225,8 @@ def main():
 
 
 def report():
+    for w in warnings:
+        print(f"::warning::{w}")
     if errors:
         print(f"VALIDATION FAILED — {len(errors)} problem(s):")
         for e in errors:
